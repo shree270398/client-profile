@@ -1,0 +1,229 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Sora", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  /* Primary — Deep Navy */
+  --color-navy-50: #f2f6fb;
+  --color-navy-100: #e2ecf6;
+  --color-navy-200: #c3d8ec;
+  --color-navy-300: #96badc;
+  --color-navy-400: #6396c7;
+  --color-navy-500: #3f78b1;
+  --color-navy-600: #2f5f94;
+  --color-navy-700: #284d78;
+  --color-navy-800: #234064;
+  --color-navy-900: #16304f;
+  --color-navy-950: #0a1526;
+
+  /* Secondary — Forest Green */
+  --color-forest-50: #effaf3;
+  --color-forest-100: #d9f3e1;
+  --color-forest-200: #b5e6c7;
+  --color-forest-300: #85d2a5;
+  --color-forest-400: #4fb57c;
+  --color-forest-500: #2d9a60;
+  --color-forest-600: #1f7b4c;
+  --color-forest-700: #1a633f;
+  --color-forest-800: #175034;
+  --color-forest-900: #143f2b;
+  --color-forest-950: #0a2418;
+
+  --color-cream: #f1f5f9;
+  --color-mist: #e8eef5;
+
+  --shadow-soft: 0 1px 2px rgb(10 21 38 / 0.04), 0 8px 24px -8px rgb(10 21 38 / 0.1);
+  --shadow-lift: 0 2px 4px rgb(10 21 38 / 0.05), 0 24px 48px -12px rgb(10 21 38 / 0.18);
+  --shadow-glow: 0 0 0 1px rgb(45 154 96 / 0.2), 0 18px 40px -12px rgb(31 123 76 / 0.35);
+
+  --radius-card: 1.25rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: var(--color-cream);
+    color: var(--color-navy-950);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+  }
+
+  .dark body {
+    background-color: var(--color-navy-950);
+    color: var(--color-navy-50);
+  }
+
+  section[id] {
+    scroll-margin-top: 5rem;
+  }
+
+  ::selection {
+    background: var(--color-forest-500);
+    color: white;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .text-gradient {
+    background: linear-gradient(120deg, var(--color-navy-700), var(--color-forest-500) 55%, var(--color-emerald-500));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .dark .text-gradient {
+    background: linear-gradient(120deg, #7cb3e3, #4fb57c 55%, #34d399);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .glass {
+    background: rgb(255 255 255 / 0.72);
+    backdrop-filter: blur(16px) saturate(160%);
+    -webkit-backdrop-filter: blur(16px) saturate(160%);
+    border: 1px solid rgb(255 255 255 / 0.6);
+  }
+
+  .dark .glass {
+    background: rgb(16 33 53 / 0.66);
+    border: 1px solid rgb(148 186 220 / 0.12);
+  }
+
+  .glass-card {
+    background: rgb(255 255 255 / 0.62);
+    backdrop-filter: blur(18px) saturate(160%);
+    -webkit-backdrop-filter: blur(18px) saturate(160%);
+    border: 1px solid rgb(255 255 255 / 0.65);
+    box-shadow: var(--shadow-soft);
+    transition: transform 0.35s ease, box-shadow 0.35s ease, background 0.35s ease;
+  }
+
+  .glass-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-lift);
+  }
+
+  .dark .glass-card {
+    background: rgb(18 34 55 / 0.6);
+    border: 1px solid rgb(148 186 220 / 0.1);
+  }
+
+  .card-ring {
+    position: relative;
+  }
+  .card-ring::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(
+      135deg,
+      rgb(63 120 177 / 0.35),
+      rgb(45 154 96 / 0.45),
+      rgb(16 185 129 / 0.25)
+    );
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+  }
+  .card-ring:hover::before {
+    opacity: 1;
+  }
+
+  .grid-pattern {
+    background-image: linear-gradient(rgb(10 21 38 / 0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(10 21 38 / 0.045) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+  .dark .grid-pattern {
+    background-image: linear-gradient(rgb(148 186 220 / 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(148 186 220 / 0.05) 1px, transparent 1px);
+  }
+
+  .noise::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.35;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.4'/%3E%3C/svg%3E");
+  }
+
+  .animate-marquee {
+    animation: marquee 42s linear infinite;
+  }
+  .animate-marquee-reverse {
+    animation: marquee-reverse 48s linear infinite;
+  }
+  .marquee-mask {
+    mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+  }
+
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  @keyframes marquee-reverse {
+    from { transform: translateX(-50%); }
+    to { transform: translateX(0); }
+  }
+
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-navy-300) transparent;
+  }
+
+  .cert-pagination .swiper-pagination-bullet {
+    background: var(--color-navy-300);
+    opacity: 0.5;
+    width: 8px;
+    height: 8px;
+    transition: all 0.3s ease;
+  }
+  .cert-pagination .swiper-pagination-bullet-active {
+    width: 26px;
+    border-radius: 999px;
+    background: var(--color-forest-500);
+    opacity: 1;
+  }
+  .cert-carousel {
+    padding-bottom: 0.5rem;
+  }
+}

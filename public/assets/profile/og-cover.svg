@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="og" x1="0%" y1="0%" x2="100%" y2="100%">
+  <stop offset="0%" stop-color="#0a1526"/>
+  <stop offset="55%" stop-color="#16304f"/>
+  <stop offset="100%" stop-color="#1f7b4c"/>
+</linearGradient></defs>
+<rect width="1200" height="630" fill="url(#og)"/>
+<circle cx="1040" cy="90" r="180" fill="#34d399" opacity="0.18"/>
+<circle cx="120" cy="560" r="220" fill="#3f78b1" opacity="0.2"/>
+<text x="90" y="240" font-family="Sora, Inter, system-ui, -apple-system, sans-serif" font-size="20" font-weight="600" letter-spacing="8" fill="#4fb57c">CSR &amp; SUSTAINABILITY</text>
+<text x="88" y="330" font-family="Sora, Inter, system-ui, -apple-system, sans-serif" font-size="72" font-weight="700" fill="#ffffff">Dinesh P Khati</text>
+<text x="90" y="400" font-family="Sora, Inter, system-ui, -apple-system, sans-serif" font-size="30" font-weight="400" fill="#c3d8ec">Leadership · Social Impact · Measurable Change</text>
+<rect x="90" y="450" width="90" height="4" rx="2" fill="#34d399"/>
+</svg>

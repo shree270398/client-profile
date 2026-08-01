@@ -1,0 +1,267 @@
+[
+  {
+    "dest": "assets/organizations/logo-1.svg",
+    "source": "kept-existing",
+    "bytes": 2656
+  },
+  {
+    "dest": "assets/organizations/logo-2.svg",
+    "source": "kept-existing",
+    "bytes": 36300
+  },
+  {
+    "dest": "assets/organizations/logo-3.svg",
+    "source": "kept-existing",
+    "bytes": 10786
+  },
+  {
+    "dest": "assets/organizations/logo-4.jpg",
+    "source": "kept-existing",
+    "bytes": 37639
+  },
+  {
+    "dest": "assets/organizations/logo-5.svg",
+    "source": "kept-existing",
+    "bytes": 8393
+  },
+  {
+    "dest": "assets/organizations/logo-6.svg",
+    "source": "kept-existing",
+    "bytes": 8485
+  },
+  {
+    "dest": "assets/organizations/logo-7.svg",
+    "source": "kept-existing",
+    "bytes": 12643
+  },
+  {
+    "dest": "assets/organizations/logo-8.svg",
+    "source": "kept-existing",
+    "bytes": 5924
+  },
+  {
+    "dest": "assets/organizations/logo-9.svg",
+    "source": "kept-existing",
+    "bytes": 4129
+  },
+  {
+    "dest": "assets/organizations/logo-10.svg",
+    "source": "kept-existing",
+    "bytes": 2469
+  },
+  {
+    "dest": "assets/profile/portrait.jpg",
+    "source": "kept-existing",
+    "bytes": 92718
+  },
+  {
+    "dest": "assets/profile/portrait-alt.jpg",
+    "source": "kept-existing",
+    "bytes": 151105
+  },
+  {
+    "dest": "assets/projects/education-village.jpg",
+    "source": "kept-existing",
+    "bytes": 376772
+  },
+  {
+    "dest": "assets/projects/digital-classrooms.jpg",
+    "source": "kept-existing",
+    "bytes": 50649
+  },
+  {
+    "dest": "assets/projects/mobile-health.jpg",
+    "source": "kept-existing",
+    "bytes": 227888
+  },
+  {
+    "dest": "assets/projects/clean-water.jpg",
+    "source": "kept-existing",
+    "bytes": 487195
+  },
+  {
+    "dest": "assets/projects/clean-energy.jpg",
+    "source": "kept-existing",
+    "bytes": 208017
+  },
+  {
+    "dest": "assets/projects/skill-centers.jpg",
+    "source": "kept-existing",
+    "bytes": 605862
+  },
+  {
+    "dest": "assets/projects/women-livelihood.jpg",
+    "source": "kept-existing",
+    "bytes": 423266
+  },
+  {
+    "dest": "assets/projects/afforestation.jpg",
+    "source": "https://picsum.photos/seed/projects-afforestation-jpg/1200/800",
+    "sourceFile": "picsum fallback",
+    "bytes": 119572,
+    "fallback": true
+  },
+  {
+    "dest": "assets/work/field-visit.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Village_communities.jpg/1280px-Village_communities.jpg",
+    "sourceFile": "File:Village communities.jpg",
+    "bytes": 332666
+  },
+  {
+    "dest": "assets/work/classroom.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Boys_teacher_and_computers_Gujarat.jpg/1280px-Boys_teacher_and_computers_Gujarat.jpg",
+    "sourceFile": "File:Boys teacher and computers Gujarat.jpg",
+    "bytes": 282085
+  },
+  {
+    "dest": "assets/work/health-camp.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Medical_Camp_-_Gangasagar_Fair_Transit_Camp_-_Kolkata_2012-01-14_0770.JPG/1280px-Medical_Camp_-_Gangasagar_Fair_Transit_Camp_-_Kolkata_2012-01-14_0770.JPG",
+    "sourceFile": "File:Medical Camp - Gangasagar Fair Transit Camp - Kolkata 2012-01-14 0770.JPG",
+    "bytes": 307951
+  },
+  {
+    "dest": "assets/work/plantation.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/1_%281%29_by_Joseph_Lazer.jpg/1280px-1_%281%29_by_Joseph_Lazer.jpg",
+    "sourceFile": "File:1 (1) by Joseph Lazer.jpg",
+    "bytes": 308071
+  },
+  {
+    "dest": "assets/work/meeting.jpg",
+    "source": "https://picsum.photos/seed/work-meeting-jpg/1200/800",
+    "sourceFile": "picsum fallback",
+    "bytes": 168379,
+    "fallback": true
+  },
+  {
+    "dest": "assets/work/ceremony.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/ea/IFR_16_-_Wreath_Laying_Ceremony_and_Inauguration_of_Maritime_Exhibition_%2802%29.jpg",
+    "sourceFile": "File:IFR 16 - Wreath Laying Ceremony and Inauguration of Maritime Exhibition (02).jpg",
+    "bytes": 118010
+  },
+  {
+    "dest": "assets/work/inspect.jpg",
+    "source": "https://picsum.photos/seed/work-inspect-jpg/1200/800",
+    "sourceFile": "picsum fallback",
+    "bytes": 73902,
+    "fallback": true
+  },
+  {
+    "dest": "assets/work/office.jpg",
+    "source": "https://picsum.photos/seed/work-office-jpg/1200/800",
+    "sourceFile": "picsum fallback",
+    "bytes": 206869,
+    "fallback": true
+  },
+  {
+    "dest": "assets/gallery/education/classroom.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Classroom_in_India.jpg/1280px-Classroom_in_India.jpg",
+    "sourceFile": "File:Classroom in India.jpg",
+    "bytes": 205227
+  },
+  {
+    "dest": "assets/gallery/education/library.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Children_Singing_the_Indian_National_Anthem_-_Flickr_-_Pratham_Books_%281%29.jpg/1280px-Children_Singing_the_Indian_National_Anthem_-_Flickr_-_Pratham_Books_%281%29.jpg",
+    "sourceFile": "File:Children Singing the Indian National Anthem - Flickr - Pratham Books (1).jpg",
+    "bytes": 257146
+  },
+  {
+    "dest": "assets/gallery/healthcare/checkup.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/The_Joint_Secretary%2C_Ministry_of_Health_and_Family_welfare%2C_Shri_Amarjit_Sinha_inaugurating_the_Health_Checkup_Camp%2C_in_New_Delhi_on_August_01%2C_2008.jpg/1280px-The_Joint_Secretary%2C_Ministry_of_Health_and_Family_welfare%2C_Shri_Amarjit_Sinha_inaugurating_the_Health_Checkup_Camp%2C_in_New_Delhi_on_August_01%2C_2008.jpg",
+    "sourceFile": "File:The Joint Secretary, Ministry of Health and Family welfare, Shri Amarjit Sinha inaugurating the Health Checkup Camp, in New Delhi on August 01, 2008.jpg",
+    "bytes": 291055
+  },
+  {
+    "dest": "assets/gallery/healthcare/vaccination.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Vaccination-polio-india.jpg",
+    "sourceFile": "File:Vaccination-polio-india.jpg",
+    "bytes": 861835
+  },
+  {
+    "dest": "assets/gallery/environment/plantation.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Tea_garden_at_Nagri_in_the_Kangra_Valley_of_Himachal_Pradesh%2C_India.jpg/1280px-Tea_garden_at_Nagri_in_the_Kangra_Valley_of_Himachal_Pradesh%2C_India.jpg",
+    "sourceFile": "File:Tea garden at Nagri in the Kangra Valley of Himachal Pradesh, India.jpg",
+    "bytes": 483689
+  },
+  {
+    "dest": "assets/gallery/environment/energy.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/62/Stamp_of_India_-_1988_-_Colnect_1017863_-_1_-_Solar_Energy.jpeg",
+    "sourceFile": "File:Stamp of India - 1988 - Colnect 1017863 - 1 - Solar Energy.jpeg",
+    "bytes": 35739
+  },
+  {
+    "dest": "assets/gallery/volunteering/volunteer-day.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Secretary_Clinton_Speaks_About_Education_and_Community_Service_%283732526746%29.jpg/1280px-Secretary_Clinton_Speaks_About_Education_and_Community_Service_%283732526746%29.jpg",
+    "sourceFile": "File:Secretary Clinton Speaks About Education and Community Service (3732526746).jpg",
+    "bytes": 183353
+  },
+  {
+    "dest": "assets/gallery/volunteering/blood-donation.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/54/Blood_Donation_Camp_on_Navy_Day_2015_%2802%29.jpg",
+    "sourceFile": "File:Blood Donation Camp on Navy Day 2015 (02).jpg",
+    "bytes": 114365
+  },
+  {
+    "dest": "assets/gallery/women-empowerment/bootcamp.jpg",
+    "source": "https://picsum.photos/seed/gallery-women-empowerment-bootcamp-jpg/1200/800",
+    "sourceFile": "picsum fallback",
+    "bytes": 197561,
+    "fallback": true
+  },
+  {
+    "dest": "assets/gallery/women-empowerment/shg.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Women_in_tribal_village%2C_Umaria_district%2C_India.jpg/1280px-Women_in_tribal_village%2C_Umaria_district%2C_India.jpg",
+    "sourceFile": "File:Women in tribal village, Umaria district, India.jpg",
+    "bytes": 423266
+  },
+  {
+    "dest": "assets/gallery/skill-development/training.jpg",
+    "source": "https://picsum.photos/seed/gallery-skill-development-training-jpg/1200/800",
+    "sourceFile": "picsum fallback",
+    "bytes": 113566,
+    "fallback": true
+  },
+  {
+    "dest": "assets/gallery/skill-development/counselling.jpg",
+    "source": "https://picsum.photos/seed/gallery-skill-development-counselling-jpg/1200/800",
+    "sourceFile": "picsum fallback",
+    "bytes": 74936,
+    "fallback": true
+  },
+  {
+    "dest": "assets/gallery/rural-development/solar-grid.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/A_village_of_MP_3.jpg/1280px-A_village_of_MP_3.jpg",
+    "sourceFile": "File:A village of MP 3.jpg",
+    "bytes": 208017
+  },
+  {
+    "dest": "assets/gallery/rural-development/digital-village.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Raghuvansh_Prasad_Singh_addressing_at_the_inauguration_of_the_National_Consultation_on_%E2%80%9CRural_Technology_and_Development_and_People%E2%80%99s_Action_for_Rural_Development_Future_Role_of_CAPART%E2%80%9D%2C_in_New_Delhi_on_May_09%2C2006.jpg/1280px-thumbnail.jpg",
+    "sourceFile": "File:Raghuvansh Prasad Singh addressing at the inauguration of the National Consultation on “Rural Technology and Development and People’s Action for Rural Development Future Role of CAPART”, in New Delhi on May 09,2006.jpg",
+    "bytes": 234551
+  },
+  {
+    "dest": "assets/gallery/events/csr-summit.jpg",
+    "source": "https://picsum.photos/seed/gallery-events-csr-summit-jpg/1200/800",
+    "sourceFile": "picsum fallback",
+    "bytes": 82583,
+    "fallback": true
+  },
+  {
+    "dest": "assets/gallery/events/conclave.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Subodh_Kant_Sahai_lighting_the_lamp_at_a_conference_on_%E2%80%9CProcessed_Foods_Advantage_India_%E2%80%93_2008_Feeding_Global_Business_Opportunities%E2%80%9D_%2C_in_New_Delhi_on_July_17%2C_2008.jpg/1280px-thumbnail.jpg",
+    "sourceFile": "File:Subodh Kant Sahai lighting the lamp at a conference on “Processed Foods Advantage India – 2008 Feeding Global Business Opportunities” , in New Delhi on July 17, 2008.jpg",
+    "bytes": 321164
+  },
+  {
+    "dest": "assets/gallery/awards/national-award.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/The_President%2C_Shri_Pranab_Mukherjee_presenting_the_Sawarn_Kamal_Award_to_Shri_Meghachandra_Kongbam_for_Best_Film_Critic%2C_at_the_63rd_National_Film_Awards_Function%2C_in_New_Delhi.jpg/1280px-thumbnail.jpg",
+    "sourceFile": "File:The President, Shri Pranab Mukherjee presenting the Sawarn Kamal Award to Shri Meghachandra Kongbam for Best Film Critic, at the 63rd National Film Awards Function, in New Delhi.jpg",
+    "bytes": 210465
+  },
+  {
+    "dest": "assets/gallery/awards/leadership.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Leadership_award_ceremony_150212-A-CR252-149.jpg/1280px-Leadership_award_ceremony_150212-A-CR252-149.jpg",
+    "sourceFile": "File:Leadership award ceremony 150212-A-CR252-149.jpg",
+    "bytes": 327590
+  }
+]
